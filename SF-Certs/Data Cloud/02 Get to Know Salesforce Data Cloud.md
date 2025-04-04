@@ -1,0 +1,1 @@
+Many companies have attempted to solve this by investing in a [[Data warehouse]], a [[Data lake]] or a [[data lakehouse]]
