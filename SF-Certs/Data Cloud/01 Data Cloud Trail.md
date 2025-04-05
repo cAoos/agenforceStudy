@@ -1,4 +1,4 @@
-- [[Learn About Data Cloud Capabilities]]
+- Learn About Data Cloud Capabilities
 - Set Up and Administer Data Cloud
 - Connect and Model Your Data
 - Resolve Identity
