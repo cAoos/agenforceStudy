@@ -1,77 +1,41 @@
 {
   "main": {
-    "id": "0f64379f4ca53398",
+    "id": "32f6762c36859e2e",
     "type": "split",
     "children": [
       {
-        "id": "3e843eefc6ca32c8",
+        "id": "4e6a684ec808192c",
         "type": "tabs",
         "children": [
           {
-            "id": "8dca2e26ae10b1c1",
+            "id": "6c65ee0ecadb20ff",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Data Cloud/00 Data Cloud.md",
+                "file": "Módulos.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-<<<<<<< HEAD
-              "title": "00 Data Cloud"
+              "title": "Módulos"
             }
           }
         ]
-=======
-              "title": "02 Get to Know Salesforce Data Cloud"
-            }
-          },
-          {
-            "id": "3873230ebc3430de",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Data Cloud/02 Get to Know Salesforce Data Cloud.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "02 Get to Know Salesforce Data Cloud"
-            }
-          },
-          {
-            "id": "493f741b58aa7ea0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "modulos.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "modulos"
-            }
-          }
-        ],
-        "currentTab": 2
->>>>>>> 2017f7043c2bc2c3fa9382ced19dd5ce3d8f5234
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "dc1d26b7b4ca5c39",
+    "id": "ca3c74defe1d4973",
     "type": "split",
     "children": [
       {
-        "id": "0319ead1a030252e",
+        "id": "ba98d13f9baaa8fb",
         "type": "tabs",
         "children": [
           {
-            "id": "ebbae0c18ce59837",
+            "id": "9c52b91a442350e1",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -84,7 +48,7 @@
             }
           },
           {
-            "id": "59ccad3c0f9a92a0",
+            "id": "224cbe25fb04ee93",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -101,7 +65,7 @@
             }
           },
           {
-            "id": "11722fe4d31b7fd7",
+            "id": "a473a59237fa8ba6",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -117,20 +81,20 @@
     "width": 300
   },
   "right": {
-    "id": "886396e49d8972d8",
+    "id": "20222df9eefc02e3",
     "type": "split",
     "children": [
       {
-        "id": "53016fbde441f423",
+        "id": "a537af1037d31e34",
         "type": "tabs",
         "children": [
           {
-            "id": "b0fffa7294974779",
+            "id": "4d8aa0097eb2e5cf",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Data Cloud/00 Data Cloud.md",
+                "file": "Módulos.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -140,25 +104,25 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for 00 Data Cloud"
+              "title": "Backlinks for Módulos"
             }
           },
           {
-            "id": "5615a1671fbfa415",
+            "id": "667b85d30c19a241",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Data Cloud/00 Data Cloud.md",
+                "file": "Módulos.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from 00 Data Cloud"
+              "title": "Outgoing links from Módulos"
             }
           },
           {
-            "id": "61df3b18011fcf7b",
+            "id": "3eac296f095c9c05",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -173,18 +137,18 @@
             }
           },
           {
-            "id": "b5ccbd5cf41a1591",
+            "id": "06199b5ab38845b4",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "Data Cloud/00 Data Cloud.md",
+                "file": "Módulos.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of 00 Data Cloud"
+              "title": "Outline of Módulos"
             }
           }
         ]
@@ -204,32 +168,16 @@
       "command-palette:Open command palette": false
     }
   },
-<<<<<<< HEAD
-  "active": "8dca2e26ae10b1c1",
+  "active": "6c65ee0ecadb20ff",
   "lastOpenFiles": [
-    "Data Cloud/02 Get to Know Salesforce Data Cloud.md",
-    "Data Cloud/01 Data Cloud Trail.md",
-    "Data Cloud/00 Data Cloud.md",
-    "Road map.md",
-    "Learn About Data Cloud Capabilities.md",
-    "Data Cloud/StorageTypes/Data lakehouse.md",
-    "Data Cloud/StorageTypes/Data lake vs Data Warehouse vs Data lakehouse.md"
-=======
-  "active": "493f741b58aa7ea0",
-  "lastOpenFiles": [
-    "Data Cloud/03 Put the Power of Data Cloud to Work.md",
-    "modulos.md",
+    "Data Cloud/Learn About Data Cloud Core Capabilities/03 Data Cloud Powered Experiences.md",
+    "Data Cloud/Learn About Data Cloud Core Capabilities/Img/how-data-cloud-works.png",
+    "Data Cloud/Learn About Data Cloud Core Capabilities/02 Put the Power of Data Cloud to Work.md",
     "Prompt.md",
-    "Road map.md",
     "Data Cloud/00 Data Cloud.md",
-    "Data Cloud/02 Get to Know Salesforce Data Cloud.md",
-    "Data Cloud/StorageTypes/Data silos.md",
-    "Data Cloud/Img/data-silos-diagram.svg",
+    "Data Cloud/Learn About Data Cloud Core Capabilities/01 Get to Know Salesforce Data Cloud.md",
     "Data Cloud/01 Data Cloud Trail.md",
-    "Data Cloud/StorageTypes/Data lake vs Data Warehouse vs Data lakehouse.md",
-    "Data Cloud/StorageTypes/Data lakehouse.md",
-    "Data Cloud/StorageTypes/Data warehouse.md",
-    "Data Cloud/StorageTypes/Data lake.md"
->>>>>>> 2017f7043c2bc2c3fa9382ced19dd5ce3d8f5234
+    "Data Cloud/d/Untitled.md",
+    "Data Cloud/Learn About Data Cloud Core Capabilities"
   ]
 }
