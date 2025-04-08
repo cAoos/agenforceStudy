@@ -1,0 +1,1 @@
+A **data source brought into Data Cloud**, for example, a _Marketing Cloud Engagement customer data extension_. These data streams can be based on **batched data** or **real-time data streams**.

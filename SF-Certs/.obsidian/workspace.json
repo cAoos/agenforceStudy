@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/04 Data Cloud Basics for Marketers.md",
+                "file": "00 Data Cloud Cert/Módulos.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "04 Data Cloud Basics for Marketers"
+              "title": "Módulos"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Módulos.md",
+                "file": "00 Data Cloud Cert/Módulos.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -155,8 +155,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -170,8 +169,18 @@
   },
   "active": "6c65ee0ecadb20ff",
   "lastOpenFiles": [
-    "00 Data Cloud Cert/Prompt.md",
+    "00 Data Cloud Cert/Data Cloud/00 Data Cloud.md",
+    "00 Data Cloud Cert/Data Cloud/01 Data Cloud Trail.md",
+    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/05 Customer 360 Data Model Terminology.md",
+    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/01 Data Model/03 DMO.md",
+    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/01 Data Model/00 Subject Area.md",
+    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/01 Data Model/02 DLO.md",
+    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/01 Data Model/01 Data Stream.md",
     "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/04 Data Cloud Basics for Marketers.md",
+    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/50 Img/customer360-data-model.png",
+    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/01 Data Model",
+    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/03 Data Cloud Powered Experiences.md",
+    "00 Data Cloud Cert/Prompt.md",
     "00 Data Cloud Cert/Módulos.md",
     "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/Data Cloud Basics for MarketersUntitled",
     "Data Cloud/Learn About Data Cloud Core Capabilities/03 Data Cloud Powered Experiences.md",
