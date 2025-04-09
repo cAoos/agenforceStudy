@@ -61,3 +61,4 @@ The **Customer 360 Data Model** helps unify and organize customer data across Sa
         
 
 > Identity resolution ensures all data fragments (e.g., Rachel, Liz, Beth) are unified into a single profile.
+

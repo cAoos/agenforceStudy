@@ -1,0 +1,2 @@
+- tough : `toff` : Dificil
+- distrustful : `distrosful` : Desconfiado
