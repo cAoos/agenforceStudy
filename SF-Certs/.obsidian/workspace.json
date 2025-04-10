@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00 Data Cloud Cert/Data Cloud/Módulos.md",
+                "file": "00 Data Cloud Cert/Data Cloud/00 Data Cloud.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Módulos"
+              "title": "00 Data Cloud"
             }
           },
           {
@@ -108,7 +108,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "00 Data Cloud Cert/Data Cloud/Módulos.md",
+                "file": "00 Data Cloud Cert/Data Cloud/00 Data Cloud.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Módulos"
+              "title": "Backlinks for 00 Data Cloud"
             }
           },
           {
@@ -183,28 +183,37 @@
   },
   "active": "6c65ee0ecadb20ff",
   "lastOpenFiles": [
-    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/07 Ethical Use Principles and Best Practices in Personalization.md",
-    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/50 Knowledge Check.md",
-    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/50 Img/knowleadge-M1-2.png",
-    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/50 Img/knowleadge-M1-1.png",
+    "00 Data Cloud Cert/Data Cloud/01_Set Up and Administer Data Cloud/00_Data Cloud Setup/00_Get to Know Data Cloud.md",
+    "y2fea09i.png",
+    "00 Data Cloud Cert/Data Cloud/01_Set Up and Administer Data Cloud/00_Data Cloud Setup/00_Documents/00_Data_Cloud_Checklist.pdf",
+    "00 Data Cloud Cert/Data Cloud/Prompt.md",
     "00 Data Cloud Cert/Data Cloud/00 Data Cloud.md",
     "00 Data Cloud Cert/Data Cloud/Módulos.md",
-    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/08 Right Balance with Cross-Channel Behavioral Messaging.md",
+    "00 Data Cloud Cert/Data Cloud/01_Set Up and Administer Data Cloud/00_Data Cloud Setup/00_Documents",
+    "00 Data Cloud Cert/Data Cloud/01_Set Up and Administer Data Cloud/00_Data Cloud Setup/New folder",
+    "00 Data Cloud Cert/Data Cloud/01_Set Up and Administer Data Cloud/New folder",
+    "00 Data Cloud Cert/Data Cloud/01_Set Up and Administer Data Cloud/00_Data Cloud Setup",
+    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/Untitled.md",
+    "00 Data Cloud Cert/Data Cloud/01_Set Up and Administer Data Cloud",
+    "00 Data Cloud Cert/Data Cloud/00_Learn About Data Cloud Core Capabilities/07 Ethical Use Principles and Best Practices in Personalization.md",
+    "00 Data Cloud Cert/Data Cloud/00_Learn About Data Cloud Core Capabilities/50 Knowledge Check.md",
+    "00 Data Cloud Cert/Data Cloud/00_Learn About Data Cloud Core Capabilities/50 Img/knowleadge-M1-2.png",
+    "00 Data Cloud Cert/Data Cloud/00_Learn About Data Cloud Core Capabilities/50 Img/knowleadge-M1-1.png",
+    "00 Data Cloud Cert/Data Cloud/00_Learn About Data Cloud Core Capabilities/08 Right Balance with Cross-Channel Behavioral Messaging.md",
     "Words.md",
-    "00 Data Cloud Cert/Data Cloud/Prompt.md",
     "Road map.md",
-    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/06 Data Cloud for B2C Commerce.md",
-    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/50 Img/five-v.webp",
-    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/05 Customer 360 Data Model Terminology.md",
+    "00 Data Cloud Cert/Data Cloud/00_Learn About Data Cloud Core Capabilities/06 Data Cloud for B2C Commerce.md",
+    "00 Data Cloud Cert/Data Cloud/00_Learn About Data Cloud Core Capabilities/50 Img/five-v.webp",
+    "00 Data Cloud Cert/Data Cloud/00_Learn About Data Cloud Core Capabilities/05 Customer 360 Data Model Terminology.md",
     "00 Data Cloud Cert/Data Cloud/01 Data Cloud Trail.md",
-    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/01 Data Model/03 DMO.md",
-    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/01 Data Model/00 Subject Area.md",
-    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/01 Data Model/02 DLO.md",
-    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/01 Data Model/01 Data Stream.md",
-    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/04 Data Cloud Basics for Marketers.md",
-    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/50 Img/customer360-data-model.png",
-    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/01 Data Model",
-    "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/03 Data Cloud Powered Experiences.md",
+    "00 Data Cloud Cert/Data Cloud/00_Learn About Data Cloud Core Capabilities/01 Data Model/03 DMO.md",
+    "00 Data Cloud Cert/Data Cloud/00_Learn About Data Cloud Core Capabilities/01 Data Model/00 Subject Area.md",
+    "00 Data Cloud Cert/Data Cloud/00_Learn About Data Cloud Core Capabilities/01 Data Model/02 DLO.md",
+    "00 Data Cloud Cert/Data Cloud/00_Learn About Data Cloud Core Capabilities/01 Data Model/01 Data Stream.md",
+    "00 Data Cloud Cert/Data Cloud/00_Learn About Data Cloud Core Capabilities/04 Data Cloud Basics for Marketers.md",
+    "00 Data Cloud Cert/Data Cloud/00_Learn About Data Cloud Core Capabilities/50 Img/customer360-data-model.png",
+    "00 Data Cloud Cert/Data Cloud/00_Learn About Data Cloud Core Capabilities/01 Data Model",
+    "00 Data Cloud Cert/Data Cloud/00_Learn About Data Cloud Core Capabilities/03 Data Cloud Powered Experiences.md",
     "00 Data Cloud Cert/Data Cloud/Learn About Data Cloud Core Capabilities/Data Cloud Basics for MarketersUntitled",
     "Data Cloud/Learn About Data Cloud Core Capabilities/03 Data Cloud Powered Experiences.md",
     "Data Cloud/Learn About Data Cloud Core Capabilities/Img/how-data-cloud-works.png",
@@ -213,7 +222,6 @@
     "Data Cloud/00 Data Cloud.md",
     "Data Cloud/Learn About Data Cloud Core Capabilities/01 Get to Know Salesforce Data Cloud.md",
     "Data Cloud/01 Data Cloud Trail.md",
-    "Data Cloud/d/Untitled.md",
     "Data Cloud/Learn About Data Cloud Core Capabilities"
   ]
 }
