@@ -1,6 +1,6 @@
 [Data Cloud](https://trailhead.salesforce.com/content/learn/trails/unlock-your-data-with-data-cloud)
 
-[[Prompt]]
+[[02_Prompt]]
 
 
 [Video Salesforce](https://www.youtube.com/watch?v=vPsKskSZQbs&list=PLgIMQe2PKPSJy-jD9vGKb0oSeBMEEe5Tu)

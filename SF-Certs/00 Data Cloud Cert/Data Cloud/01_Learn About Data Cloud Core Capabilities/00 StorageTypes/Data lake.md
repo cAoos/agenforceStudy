@@ -8,3 +8,6 @@ A diferencia del Data Warehouse, que requiere que los datos estén organizados y
 - **Flexibilidad**: Admite todo tipo de datos (JSON, XML, CSV, audio, video, logs...).
 - **Bajo costo**: Generalmente usa almacenamiento en la nube.
 - **Ideal para Big Data y Machine Learning**, ya que mantiene los datos en bruto listos para procesarse según las necesidades.
+
+# Map
+

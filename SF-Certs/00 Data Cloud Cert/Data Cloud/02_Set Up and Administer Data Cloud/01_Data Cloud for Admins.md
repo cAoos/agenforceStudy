@@ -19,6 +19,7 @@ It's useful when the company has a single line of business .
 
 When provisioning Data Cloud in an existing org, a single Data Cloud instance can still connect to multiple different Salesforce core org if is need it. 
 
+![[datacloud-on-existing-datacloud-org.png]]
 # Brand new Salesforce Org
 
 It make sense if the company has multiple Salesforce Org
@@ -27,4 +28,13 @@ It make sense if the company has multiple Salesforce Org
 
 ![[Pasted image 20250414143013.png]]
 
-# Data Kits
+
+Diagnose and ==Explore data== using ==*Profile explorer*==, ==*Data explorer*== and ==*API*==
+# Unified Profile record page
+
+![[unified-profile.png]]
+
+
+# Data Explorer
+
+
