@@ -1,8 +1,8 @@
 {
-  "cssTheme": "",
+  "cssTheme": "Blue Topaz",
   "textFontFamily": "",
   "interfaceFontFamily": "",
-  "baseFontSize": 14,
+  "baseFontSize": 16,
   "baseFontSizeAction": true,
   "accentColor": "#9f05b3",
   "theme": "moonstone"
