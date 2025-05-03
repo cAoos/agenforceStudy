@@ -14,7 +14,7 @@ The **Customer 360 Data Model** helps unify and organize customer data across Sa
 | **[[01 Data Stream\|Data Stream]]**   | Ingested data source (batch or real-time) like a customer data extension |
 | **[[02 DLO\|DLO]]**                   | Data Lake Object – container for data from streams                       |
 | **[[03 DMO\|DMO]]**                   | Data Model Object – structure organizing data (standard or custom)       |
-| **[[Attribute]]**                     | A specific field within a DMO (e.g., First Name)                         |
+| **[[04 Attribute]]**                     | A specific field within a DMO (e.g., First Name)                         |
 | **[[Foreign Key]]**                   | Link that relates data sources (e.g., Customer ID)                       |
 
 ---
