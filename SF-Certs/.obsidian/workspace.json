@@ -50,8 +50,23 @@
               "icon": "lucide-file",
               "title": "Engagement Data Model"
             }
+          },
+          {
+            "id": "49be1ba91141bbaa",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/02_DataStreamTransform/02_Streaming Data Transform.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "02_Streaming Data Transform"
+            }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -198,19 +213,23 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "02e462b6e9c69032",
+  "active": "49be1ba91141bbaa",
   "lastOpenFiles": [
+    "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/02_DataStreamTransform/00_Transform ways.md",
+    "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/02_DataStreamTransform/02_Streaming Data Transform.md",
+    "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/02_DataStreamTransform/01_Batch transform.md",
+    "00 Data Cloud Cert/Data Cloud/00_Plan/02_Prompt.md",
+    "00 Data Cloud Cert/Data Cloud/00_Plan/00_Módulos.md",
+    "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/02_DataStreamTransform",
     "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/01_Customer 360 Data Model for Data Cloud/Engagement Data Model.md",
     "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/01_Customer 360 Data Model for Data Cloud/Map Data Sources To Data Cloud.md",
     "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/01_Customer 360 Data Model for Data Cloud",
     "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/01_Customer 360 Data Model for Data Cloud/Get to Know Data Model Objects.md",
-    "00 Data Cloud Cert/Data Cloud/00_Plan/02_Prompt.md",
     "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/01 Data Model/06 Individual in the Party Subject Area.md",
     "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/01 Data Model/05 Party.md",
     "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/50 Img/party-example.png",
     "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/50 Img/party-dmo.png",
     "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/01 Data Model/04 Attribute.md",
-    "00 Data Cloud Cert/Data Cloud/00_Plan/00_Módulos.md",
     "00 Data Cloud Cert/Data Cloud/00_Plan/01_Road map.md",
     "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/05 Customer 360 Data Model Terminology.md",
     "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/01 Data Model/03 DMO.md",
@@ -237,13 +256,10 @@
     "00 Data Cloud Cert/Data Cloud/02_Set Up and Administer Data Cloud/03_DataKit",
     "00 Data Cloud Cert/Data Cloud/02_Set Up and Administer Data Cloud/01_Data Cloud for Admins.md",
     "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/00 StorageTypes/Data lake.md",
-    "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/01 Data Model/01 Data Stream.md",
-    "00 Data Cloud Cert/Data Cloud/02_Set Up and Administer Data Cloud/00_Data Cloud Setup/02_Set up Data Cloud.md",
     "00 Data Cloud Cert/Data Cloud/00_Plan",
     "00 Data Cloud Cert/Data Cloud/02_Set Up and Administer Data Cloud/50 img",
     "00 Data Cloud Cert/Data Cloud/02_Set Up and Administer Data Cloud/00_Data Cloud Setup/00_Documents/00_Data_Cloud_Checklist.pdf",
     "00 Data Cloud Cert/Data Cloud/02_Set Up and Administer Data Cloud/00_Data Cloud Setup/00_Documents",
-    "00 Data Cloud Cert/Data Cloud/01_Set Up and Administer Data Cloud/00_Data Cloud Setup/New folder",
-    "00 Data Cloud Cert/Data Cloud/01_Set Up and Administer Data Cloud/New folder"
+    "00 Data Cloud Cert/Data Cloud/01_Set Up and Administer Data Cloud/00_Data Cloud Setup/New folder"
   ]
 }
