@@ -57,16 +57,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/02_DataStreamTransform/02_Streaming Data Transform.md",
+                "file": "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/Normalized Data Model.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "02_Streaming Data Transform"
+              "title": "Normalized Data Model"
+            }
+          },
+          {
+            "id": "238965159a0429ec",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/Contact Points Objects/Contact Point Objects.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Contact Point Objects"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -213,53 +227,53 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "49be1ba91141bbaa",
+  "active": "238965159a0429ec",
   "lastOpenFiles": [
-    "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/02_DataStreamTransform/00_Transform ways.md",
-    "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/02_DataStreamTransform/02_Streaming Data Transform.md",
-    "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/02_DataStreamTransform/01_Batch transform.md",
+    "📞Contact Point Phone.md",
+    "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/Contact Points Objects/Contact Point Objects.md",
+    "📧 Contact Point Email.md",
+    "📲 Contact Point App.md",
+    "🏠Contact Point Address.md",
+    "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/Contact Points Objects",
+    "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/Individual Object.md",
+    "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/50_Knowledge check.md",
+    "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/01 Data Model/06 Individual in the Party Subject Area.md",
+    "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/Creating a Unified Profile.md",
     "00 Data Cloud Cert/Data Cloud/00_Plan/02_Prompt.md",
+    "00 Data Cloud Cert/Data Cloud/00 Data Cloud.md",
+    "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity",
+    "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/Normalized Data Model.md",
+    "bundles.md",
     "00 Data Cloud Cert/Data Cloud/00_Plan/00_Módulos.md",
+    "00 Data Cloud Cert/Data Cloud/00_Plan/01_Road map.md",
+    "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/img/denormalized-data.png",
+    "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/img/normalized-data.png",
+    "00 Data Cloud Cert/Data Cloud/02_Set Up and Administer Data Cloud/50_Knowledge check.md",
+    "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/02_DataStreamTransform/02_Streaming Data Transform.md",
+    "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/02_DataStreamTransform/00_Transform ways.md",
+    "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/02_DataStreamTransform/01_Batch transform.md",
     "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/02_DataStreamTransform",
     "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/01_Customer 360 Data Model for Data Cloud/Engagement Data Model.md",
     "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/01_Customer 360 Data Model for Data Cloud/Map Data Sources To Data Cloud.md",
     "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/01_Customer 360 Data Model for Data Cloud",
     "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/01_Customer 360 Data Model for Data Cloud/Get to Know Data Model Objects.md",
-    "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/01 Data Model/06 Individual in the Party Subject Area.md",
     "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/01 Data Model/05 Party.md",
     "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/50 Img/party-example.png",
     "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/50 Img/party-dmo.png",
     "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/01 Data Model/04 Attribute.md",
-    "00 Data Cloud Cert/Data Cloud/00_Plan/01_Road map.md",
     "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/05 Customer 360 Data Model Terminology.md",
     "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/01 Data Model/03 DMO.md",
-    "Data model object.md",
-    "00 Data Cloud Cert/Data Cloud/00 Data Cloud.md",
-    "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/Data dictionary.md",
-    "bundles.md",
-    "00 Data Cloud Cert/Data Cloud/01 Data Cloud Trail.md",
     "Pasted image 20250423081308.png",
     "Pasted image 20250423081433.png",
-    "Untitled.md",
-    "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/00_Data Ingestion and Mapping - Overview.md",
     "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/img/data-model-required-mappings.png",
     "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/img/capture-details-data-streams.png",
     "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/img/capture-data-sources.png",
     "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/img/capture-use-cases.png",
     "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/img",
-    "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/img/data-needed.png",
-    "00 Data Cloud Cert/Data Cloud/02_Set Up and Administer Data Cloud/50_Knowledge check.md",
     "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data",
-    "00 Data Cloud Cert/Data Cloud/02_Set Up and Administer Data Cloud/50 img/knowlegde-q2.png",
-    "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/50 Knowledge Check.md",
-    "00 Data Cloud Cert/Data Cloud/02_Set Up and Administer Data Cloud/03_DataKit/Data Kit.md",
     "00 Data Cloud Cert/Data Cloud/02_Set Up and Administer Data Cloud/03_DataKit",
-    "00 Data Cloud Cert/Data Cloud/02_Set Up and Administer Data Cloud/01_Data Cloud for Admins.md",
-    "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/00 StorageTypes/Data lake.md",
     "00 Data Cloud Cert/Data Cloud/00_Plan",
     "00 Data Cloud Cert/Data Cloud/02_Set Up and Administer Data Cloud/50 img",
-    "00 Data Cloud Cert/Data Cloud/02_Set Up and Administer Data Cloud/00_Data Cloud Setup/00_Documents/00_Data_Cloud_Checklist.pdf",
-    "00 Data Cloud Cert/Data Cloud/02_Set Up and Administer Data Cloud/00_Data Cloud Setup/00_Documents",
-    "00 Data Cloud Cert/Data Cloud/01_Set Up and Administer Data Cloud/00_Data Cloud Setup/New folder"
+    "00 Data Cloud Cert/Data Cloud/02_Set Up and Administer Data Cloud/00_Data Cloud Setup/00_Documents/00_Data_Cloud_Checklist.pdf"
   ]
 }

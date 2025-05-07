@@ -1,4 +1,6 @@
 [Data Cloud](https://trailhead.salesforce.com/content/learn/trails/unlock-your-data-with-data-cloud)
+https://help.salesforce.com/s/articleView?id=data.c360_a_normalized_and_denormalized_data.htm&type=5
+
 
 [[02_Prompt]]
 
