@@ -85,16 +85,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00 Data Cloud Cert/Data Cloud/00 Data Cloud.md",
+                "file": "01 Agent Force/01_study-promt.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00 Data Cloud"
+              "title": "01_study-promt"
+            }
+          },
+          {
+            "id": "155e59667d296b4f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01 Agent Force/00_Agent Force.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "00_Agent Force"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -241,8 +255,25 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "273cac8219364aaa",
+  "active": "9c52b91a442350e1",
   "lastOpenFiles": [
+    "01 Agent Force/01_study-promt.md",
+    "01 Agent Force/00_Agent Force.md",
+    "01 Agent Force/00_documents-basics/SALESFORCE-AI-SPECIALIST.pdf",
+    "01 Agent Force/02_promts-promtfundamentals/🧪 Testing and Reviewing Flex Templates in Prompt Builder.md",
+    "01 Agent Force/02_promts-promtfundamentals/🧠Einstein Prompt Builder en Salesforce.md",
+    "01 Agent Force/02_promts-promtfundamentals/🔒Promt Builder Security.md",
+    "01 Agent Force/02_promts-promtfundamentals/📨 Build a Sales Email Prompt Template.md",
+    "01 Agent Force/02_promts-promtfundamentals/📝 Promt Template.md",
+    "01 Agent Force/02_promts-promtfundamentals/📌 Promt.md",
+    "01 Agent Force/02_promts-promtfundamentals/📋Promt plans.md",
+    "01 Agent Force/02_promts-promtfundamentals/⚙️Promt Builder.md",
+    "01 Agent Force/02_promts-promtfundamentals",
+    "01 Agent Force/01_generative-ia-basics/Generative AI.md",
+    "01 Agent Force/01_generative-ia-basics",
+    "01 Agent Force/00_documents-basics",
+    "01 Agent Force/New folder",
+    "00 Data Cloud Cert/Data Cloud/00 Data Cloud.md",
     "00 Data Cloud Cert/Data Cloud/00_Plan/01_Road map.md",
     "00 Data Cloud Cert/Data Cloud/00_Plan/00_Módulos.md",
     "00 Data Cloud Cert/Data Cloud/00_Plan/02_Prompt.md",
@@ -250,7 +281,6 @@
     "01 Agent Force/promts-promtfundamentals/🧪 Testing and Reviewing Flex Templates in Prompt Builder.md",
     "00 Data Cloud Cert/Data Cloud/05_Insight",
     "01 Agent Force/promts-promtfundamentals/🧠Einstein Prompt Builder en Salesforce.md",
-    "01 Agent Force/study-promt.md",
     "01 Agent Force/promts-promtfundamentals/📨 Build a Sales Email Prompt Template.md",
     "01 Agent Force/promts-promtfundamentals/🔒Promt Builder Security.md",
     "01 Agent Force/promts-promtfundamentals/⚙️Promt Builder.md",
@@ -259,35 +289,18 @@
     "01 Agent Force/promts-promtfundamentals/📌 Promt.md",
     "01 Agent Force/generative-ia-basics/Generative AI.md",
     "01 Agent Force/generative-ia-basics",
-    "bundles.md",
     "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/img/Pasted image 20250507142610.png",
     "01 Agent Force/promts-promtfundamentals/00_Promts",
     "01 Agent Force/promts-promtfundamentals",
     "01 Agent Force",
-    "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/00_🧩 Identity Resolution.md",
-    "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/04_Match Rules.md",
     "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/img/Pasted image 20250507221246.png",
     "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/img/Pasted image 20250507221228.png",
-    "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/00_Rulesets.md",
-    "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/03_🔄 Reconciliation Rules.md",
     "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/img/Pasted image 20250507142626.png",
     "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/img/identity-resolution-big-picture.png",
-    "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/02_Creating a Unified Profile.md",
     "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/img/reconciliation-rules-level.png",
     "9c94e80683a18955db15af378415555c_kix.2m73mnq31ggl.webp",
-    "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/img",
     "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/img/match-rule.png",
-    "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/Contact Points Objects/🏠Contact Point Address.md",
-    "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/Contact Points Objects/Contact Point Objects.md",
-    "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/Contact Points Objects/📞Contact Point Phone.md",
-    "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/Contact Points Objects/📧 Contact Point Email.md",
-    "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/Contact Points Objects/📲 Contact Point App.md",
-    "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/Contact Points Objects",
-    "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/40_Individual Object.md",
-    "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity",
     "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/img/denormalized-data.png",
-    "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/img/normalized-data.png",
-    "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/02_DataStreamTransform",
-    "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/01_Customer 360 Data Model for Data Cloud"
+    "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/img/normalized-data.png"
   ]
 }
