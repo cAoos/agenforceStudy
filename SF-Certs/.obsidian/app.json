@@ -1,6 +1,6 @@
 {
   "alwaysUpdateLinks": true,
-  "vimMode": true,
+  "vimMode": false,
   "strictLineBreaks": true,
-  "showLineNumber": true
+  "showLineNumber": false
 }
