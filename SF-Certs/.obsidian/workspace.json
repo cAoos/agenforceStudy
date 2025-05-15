@@ -99,12 +99,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00 Data Cloud Cert/Data Cloud/00_Plan/00_Módulos.md",
+                "file": "00 Data Cloud Cert/Data Cloud/05_Insight/50_Knowledge test.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00_Módulos"
+              "title": "50_Knowledge test"
             }
           }
         ],
@@ -140,7 +140,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "Segment on",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -165,7 +165,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 326.5
   },
   "right": {
     "id": "20222df9eefc02e3",
@@ -257,22 +257,25 @@
   },
   "active": "155e59667d296b4f",
   "lastOpenFiles": [
-    "00 Data Cloud Cert/Data Cloud/00 Data Cloud.md",
-    "00 Data Cloud Cert/Data Cloud/05_Insight/Segment/Create Filtered Segments.md",
     "00 Data Cloud Cert/Data Cloud/05_Insight/Segment/1_🔍Segment.md",
+    "00 Data Cloud Cert/Data Cloud/05_Insight/Segment/0_🔍📤🟢Segment, publish and Activate.md",
+    "00 Data Cloud Cert/Data Cloud/05_Insight/Segment/4_🎯Activation Targets.md",
+    "00 Data Cloud Cert/Data Cloud/05_Insight/📊 Create Calculated Insights in Data Cloud.md",
+    "00 Data Cloud Cert/Data Cloud/05_Insight/Segment/2_📤Publish.md",
+    "00 Data Cloud Cert/Data Cloud/05_Insight/Segment/3_🚀 Activate.md",
+    "00 Data Cloud Cert/Data Cloud/05_Insight/Segment/Create Filtered Segments.md",
+    "00 Data Cloud Cert/Data Cloud/05_Insight/50_Knowledge test.md",
+    "00 Data Cloud Cert/Data Cloud/05_Insight/📊Insight.md",
+    "00 Data Cloud Cert/Data Cloud/05_Insight/Dimension.md",
+    "00 Data Cloud Cert/Data Cloud/00_Plan/02_Prompt.md",
+    "00 Data Cloud Cert/Data Cloud/00 Data Cloud.md",
+    "00 Data Cloud Cert/Data Cloud/00_Plan/00_Módulos.md",
     "00 Data Cloud Cert/Data Cloud/05_Insight/📘Terminology.md",
     "00 Data Cloud Cert/Data Cloud/05_Insight/img/container-example.png",
     "00 Data Cloud Cert/Data Cloud/05_Insight/img",
     "00 Data Cloud Cert/Data Cloud/05_Insight/img/segment-canvas.png",
-    "00 Data Cloud Cert/Data Cloud/05_Insight/📊Insight.md",
-    "00 Data Cloud Cert/Data Cloud/05_Insight/Segment/3_🚀 Activate.md",
-    "00 Data Cloud Cert/Data Cloud/05_Insight/Segment/4_🎯Activation Targets.md",
-    "00 Data Cloud Cert/Data Cloud/05_Insight/Segment/2_📤Publish.md",
     "00 Data Cloud Cert/Data Cloud/05_Insight/Segment/Overview.md",
-    "00 Data Cloud Cert/Data Cloud/05_Insight/Segment/0_🔍📤🟢Segment, publish and Activate.md",
-    "00 Data Cloud Cert/Data Cloud/00_Plan/02_Prompt.md",
     "00 Data Cloud Cert/Data Cloud/00_Plan/01_Road map.md",
-    "00 Data Cloud Cert/Data Cloud/00_Plan/00_Módulos.md",
     "00 Data Cloud Cert/Data Cloud/05_Insight/Segment",
     "01 Agent Force/02_promts-promtfundamentals/🧪 Testing and Reviewing Flex Templates in Prompt Builder.md",
     "01 Agent Force/00_Agent Force.md",
@@ -286,13 +289,10 @@
     "01 Agent Force/02_promts-promtfundamentals/📋Promt plans.md",
     "01 Agent Force/02_promts-promtfundamentals/⚙️Promt Builder.md",
     "01 Agent Force/02_promts-promtfundamentals",
-    "01 Agent Force/01_generative-ia-basics/Generative AI.md",
     "01 Agent Force/01_generative-ia-basics",
     "01 Agent Force/00_documents-basics",
     "01 Agent Force/New folder",
-    "01 Agent Force/promts-promtfundamentals/🧪 Testing and Reviewing Flex Templates in Prompt Builder.md",
     "00 Data Cloud Cert/Data Cloud/05_Insight",
-    "01 Agent Force/promts-promtfundamentals/🧠Einstein Prompt Builder en Salesforce.md",
     "01 Agent Force/generative-ia-basics",
     "00 Data Cloud Cert/Data Cloud/04_Resolve-Identity/img/Pasted image 20250507142610.png",
     "01 Agent Force/promts-promtfundamentals/00_Promts",
