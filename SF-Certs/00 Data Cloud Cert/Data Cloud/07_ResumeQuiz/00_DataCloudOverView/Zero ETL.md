@@ -1,0 +1,3 @@
+Zero-ETL (Extract, Transform, Load) provides near real-time, direct access to data in Data Cloud, while maintaining standards of security and governance.
+
+While governance policies are crucial, they are not the means to achieve integration and harmonization of data from various sources. Customer feedback is related to marketing and product management, and not to integrating data into Data Cloud. The agile methodology is broadly used by project management officers to control the deliverables, not data segmentation flows.

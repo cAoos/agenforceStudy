@@ -59,3 +59,16 @@ Segment ayuda a transmitir el mensaje correcto, en el momento correcto, a la aud
 ![[activation-config.png]]
 - Para añadir atributos se le da en **Add atributes
 	- Drag and drop
+
+>[!danger] Segment Publish Types
+>- Standard Publish
+>- Rapid Publish
+>Publish Schedule
+>- Don´t refresh
+>- 12 horas
+>- 24 horas
+
+Para ver si una activación está hay dos formas
+- Activation Tab
+- Segment tab
+

@@ -50,15 +50,10 @@ The **Customer 360 Data Model** helps unify and organize customer data across Sa
 ### 🔑 **Individual ID** is the key linking field
 
 - It connects all contact points and identifiers to the core individual.
-    
 - Examples:
-    
     - Many `Contact Point Email` → One `Individual`
-        
     - Many `Contact Point Phone` → One `Individual`
-        
     - One `Unified Link Individual` ↔ One `Individual` (1:1 relationship after identity resolution)
-        
 
 > Identity resolution ensures all data fragments (e.g., Rachel, Liz, Beth) are unified into a single profile.
 

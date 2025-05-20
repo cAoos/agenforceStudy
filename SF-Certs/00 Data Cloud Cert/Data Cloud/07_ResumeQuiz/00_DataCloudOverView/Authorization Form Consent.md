@@ -1,0 +1,1 @@
+![[autorization-form-consent.png]]
