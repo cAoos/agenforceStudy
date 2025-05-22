@@ -24,21 +24,91 @@
             }
           },
           {
-            "id": "e536a920ee44756c",
+            "id": "8c98565543ada116",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00 Data Cloud Cert/Data Cloud/07_ResumeQuiz/00_DataCloudOverView/00_DataCloudOverview-Test.md",
+                "file": "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/01 Data Model/06 Individual in the Party Subject Area.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00_DataCloudOverview-Test"
+              "title": "06 Individual in the Party Subject Area"
+            }
+          },
+          {
+            "id": "fb46cf1c856306d8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/01_Customer 360 Data Model for Data Cloud/Engagement Data Model.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Engagement Data Model"
+            }
+          },
+          {
+            "id": "49be1ba91141bbaa",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00 Data Cloud Cert/Data Cloud/03_connect-and-model-your-data/Normalized Data Model.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Normalized Data Model"
+            }
+          },
+          {
+            "id": "238965159a0429ec",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00 Data Cloud Cert/Data Cloud/00_Plan/01_Road map.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01_Road map"
+            }
+          },
+          {
+            "id": "273cac8219364aaa",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01 Agent Force/01_study-promt.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01_study-promt"
+            }
+          },
+          {
+            "id": "155e59667d296b4f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00 Data Cloud Cert/Data Cloud/06_ActOnData/00_Act on Data.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "00_Act on Data"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -70,7 +140,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Zero ",
+                "query": "Segment on",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -187,51 +257,51 @@
   },
   "active": "9c52b91a442350e1",
   "lastOpenFiles": [
-    "00 Data Cloud Cert/Data Cloud/07_ResumeQuiz/00_DataCloudOverView/Img/Pasted image 20250520092555.png",
-    "00 Data Cloud Cert/Data Cloud/06_ActOnData/BYOL.md",
-    "00 Data Cloud Cert/Data Cloud/07_ResumeQuiz/00_DataCloudOverView/00_DataCloudOverview-Test.md",
-    "00 Data Cloud Cert/Data Cloud/07_ResumeQuiz/00_DataCloudOverView/Authorization Form Consent.md",
-    "00 Data Cloud Cert/Data Cloud/07_ResumeQuiz/00_DataCloudOverView/Img/autorization-form-consent.png",
-    "00 Data Cloud Cert/Data Cloud/07_ResumeQuiz/00_DataCloudOverView/Deletion Request.md",
-    "00 Data Cloud Cert/Data Cloud/07_ResumeQuiz/00_DataCloudOverView/Zero ETL.md",
+    "00 Data Cloud Cert/Data Cloud/Quiz/04_IdentityResolution/04_Identity Resolution.md",
+    "00 Data Cloud Cert/Data Cloud/Quiz/04_IdentityResolution/Untitled.md",
+    "00 Data Cloud Cert/Data Cloud/Quiz/06_ActOnData/06_ActOnData.md",
+    "00 Data Cloud Cert/Data Cloud/Quiz/06_ActOnData/06_ActOnDate.md",
+    "00 Data Cloud Cert/Data Cloud/Quiz/06_ActOnData/Untitled.md",
+    "00 Data Cloud Cert/Data Cloud/08_UnionComplete/03_Data Ingestion and Modeling.pdf",
+    "00 Data Cloud Cert/Data Cloud/08_UnionComplete/Data Ingestion and Modeling.pdf",
+    "00 Data Cloud Cert/Data Cloud/08_UnionComplete",
+    "00 Data Cloud Cert/Data Cloud/New folder",
+    "00 Data Cloud Cert/Data Cloud/Quiz/03_DataIngestionAndModeling/Data Ingestion and Modeling.pdf",
+    "00 Data Cloud Cert/Data Cloud/Quiz/03_DataIngestionAndModeling/Data Ingestion and Modeling.md",
+    "00 Data Cloud Cert/Data Cloud/Quiz/03_DataIngestionAndModeling/Untitled.md",
     "Review.md",
-    "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/08 Right Balance with Cross-Channel Behavioral Messaging.md",
-    "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/05 Customer 360 Data Model Terminology.md",
-    "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/04 Data Cloud Basics for Marketers.md",
-    "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/03 Data Cloud Powered Experiences.md",
-    "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/02 Put the Power of Data Cloud to Work.md",
-    "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/01 Get to Know Salesforce Data Cloud.md",
-    "00 Data Cloud Cert/Data Cloud/00_Plan/00_Módulos.md",
-    "00 Data Cloud Cert/Data Cloud/Quiz/Untitled 3",
+    "00 Data Cloud Cert/bundles.md",
+    "00 Data Cloud Cert/Data Cloud/06_ActOnData/BYOL.md",
+    "00 Data Cloud Cert/Data Cloud/06_ActOnData/01_DataActions.md",
+    "00 Data Cloud Cert/Data Cloud/Quiz/GeneralSummary/01_SetupAndAdministrator/Setup and administrator resume.md",
+    "00 Data Cloud Cert/Data Cloud/Quiz/Untitled 2/Pasted image 20250518220057.png",
     "00 Data Cloud Cert/Data Cloud/Quiz/Untitled 2/Pasted image 20250518220249.png",
     "00 Data Cloud Cert/Data Cloud/Quiz/Untitled 2/Pasted image 20250518220158.png",
-    "00 Data Cloud Cert/Data Cloud/Quiz/Untitled 2/Pasted image 20250518220057.png",
     "00 Data Cloud Cert/Data Cloud/Quiz/Untitled 2/Pasted image 20250518215921.png",
-    "00 Data Cloud Cert/Data Cloud/Quiz/Untitled 2/Pasted image 20250518215715.png",
     "00 Data Cloud Cert/Data Cloud/Quiz/Untitled 2/Pasted image 20250518215559.png",
     "00 Data Cloud Cert/Data Cloud/Quiz/Untitled 2/Pasted image 20250518215522.png",
+    "00 Data Cloud Cert/Data Cloud/Quiz/Untitled 2/Pasted image 20250518215715.png",
     "00 Data Cloud Cert/Data Cloud/Quiz/Untitled 2/Pasted image 20250518215354.png",
     "00 Data Cloud Cert/Data Cloud/Quiz/Untitled 2/Pasted image 20250518215222.png",
-    "00 Data Cloud Cert/Data Cloud/Quiz/Untitled 2",
-    "00 Data Cloud Cert/Data Cloud/Quiz/Untitled 1",
-    "00 Data Cloud Cert/Data Cloud/Quiz/Untitled",
-    "00 Data Cloud Cert/Data Cloud/Quiz/Promt",
-    "00 Data Cloud Cert/Data Cloud/Quiz/GeneralSummary/01_SetupAndAdministrator/DataStream",
-    "00 Data Cloud Cert/Data Cloud/Quiz/GeneralSummary/01_SetupAndAdministrator/Setup and administrator resume.md",
+    "00 Data Cloud Cert/Data Cloud/Quiz/Untitled 2/Pasted image 20250518215104.png",
     "00 Data Cloud Cert/Data Cloud/Quiz/GeneralSummary/GeneralSummary.md",
     "00 Data Cloud Cert/Data Cloud/Quiz/GeneralSummary/01_SetupAndAdministrator",
-    "00 Data Cloud Cert/Data Cloud/Quiz/GeneralSummary",
     "00 Data Cloud Cert/Data Cloud/Quiz/06_ActOnData/ActOnData.md",
-    "00 Data Cloud Cert/Data Cloud/Quiz/06_ActOnData",
     "00 Data Cloud Cert/Data Cloud/Quiz/05_Segment/Segment.md",
-    "00 Data Cloud Cert/Data Cloud/Quiz/05_Segment",
     "00 Data Cloud Cert/Data Cloud/Quiz/04_IdentityResolution/Identity Resolution.md",
     "00 Data Cloud Cert/Data Cloud/Quiz/03_DataIngestionAndModeling/DataIngestion.md",
     "00 Data Cloud Cert/Data Cloud/Quiz/01_SetUp and Administrator/SetUpQ2.md",
     "00 Data Cloud Cert/Data Cloud/Quiz/01_SetUp and Administrator/SetUp.md",
     "00 Data Cloud Cert/Data Cloud/Quiz/01_SetUp and Administrator/C_SetUpQ.md",
+    "00 Data Cloud Cert/Data Cloud/Quiz/Untitled 2",
+    "00 Data Cloud Cert/Data Cloud/Quiz/Untitled 1",
+    "00 Data Cloud Cert/Data Cloud/Quiz/GeneralSummary",
+    "00 Data Cloud Cert/Data Cloud/Quiz/Untitled",
     "00 Data Cloud Cert/Data Cloud/Quiz/Review.md",
-    "00 Data Cloud Cert/Data Cloud/01_Learn About Data Cloud Core Capabilities/01 Data Model/06 Individual in the Party Subject Area.md",
-    "00 Data Cloud Cert/bundles.md"
+    "00 Data Cloud Cert/Data Cloud/07_ResumeQuiz/00_DataCloudOverView/Zero ETL.md",
+    "00 Data Cloud Cert/Data Cloud/07_ResumeQuiz/00_DataCloudOverView/Deletion Request.md",
+    "00 Data Cloud Cert/Data Cloud/07_ResumeQuiz/00_DataCloudOverView/Authorization Form Consent.md",
+    "00 Data Cloud Cert/Data Cloud/07_ResumeQuiz/00_DataCloudOverView/00_DataCloudOverview-Test.md",
+    "00 Data Cloud Cert/Data Cloud/06_ActOnData/00_Act on Data.md"
   ]
 }
